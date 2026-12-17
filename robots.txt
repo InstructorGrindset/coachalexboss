@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://coachalexboss.com/sitemap.xml
